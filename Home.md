@@ -1,5 +1,5 @@
 # MapGen
-MapGen is a desktop map augmentation tool that allows users to import, modify, and export 3D map files with custom objects and preferences.
+MapGen is a map augmentation tool that allows users to import, modify, and export 3D map files with custom objects and preferences.
 
 ## Functional Requirements
 ### Map Import
@@ -22,10 +22,6 @@ This modifies can be made by hand or automatically based on user preferance.
 
 Users can import their own 3D models and place them on the base map as part of the augmentation.
 
-### Real-Time Preview
-
-A built-in 3D viewer displays both the original and augmented map in real time, allowing users to interactively inspect changes.
-
 ### Exporting Augmented Maps
 
 Users can export the final augmented map as modified .dae or .obj mesh.
@@ -35,7 +31,7 @@ Users can export the final augmented map as modified .dae or .obj mesh.
 
 ### Usability
 
-Users can add or modify meshes using UI tools like buttons, lists etc.
+Users can add or modify meshes using config files.
 
 ### Cross-Platform Support
 
