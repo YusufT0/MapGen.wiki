@@ -28,6 +28,44 @@ A built-in 3D viewer displays both the original and augmented map in real time, 
 
 ### Exporting Augmented Maps
 
-Users can export the final augmented map as:
+Users can export the final augmented map as modified .dae or .obj mesh.
 
-Modified .dae or .obj mesh
+
+## Non-Functional Requirements
+
+### Usability
+
+Users can add or modify meshes using UI tools like buttons, lists etc.
+
+### Cross-Platform Support
+
+The tool should run on Windows, macOS, and Linux.
+
+### Performance
+
+Real-time preview should stay responsive during object manipulation.
+
+### Modularity
+
+The system must separate UI logic and processing logic for easy future upgrades or feature additions.
+
+### Offline Functionality
+
+The application should work entirely offline after installation—no internet connection required for any feature.
+
+### Security
+
+The tool must not execute or access arbitrary scripts in imported files.
+
+File system access should be limited to user actions like importing/exporting only.
+
+### Error Handling
+
+Must provide feedback on issues like invalid file formats or geometry problems.
+
+App should recover from backend crashes or corrupted input.
+
+### Extensibility
+
+Designed in a way that new features can be added by users.
+
