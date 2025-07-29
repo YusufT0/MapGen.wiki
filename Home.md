@@ -24,14 +24,14 @@ Users can import their own 3D models and place them on the base map as part of t
 
 ### Exporting Augmented Maps
 
-Users can export the final augmented map as modified .dae or .obj mesh.
+Users can export the final augmented maps as modified .dae or .obj mesh.
 
 
 ## Non-Functional Requirements
 
 ### Usability
 
-Users can add or modify meshes using config files.
+Users can add or modify meshes using a yaml file.
 
 ### Cross-Platform Support
 
