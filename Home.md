@@ -1,6 +1,4 @@
-# MapGen - Technical Requirements
-
-## Project Overview
+# Project Overview
 MapGen is a map augmentation tool that allows users to import, modify, and export 3D map files with custom objects and preferences through YAML configuration files.
 
 ## Functional Requirements
