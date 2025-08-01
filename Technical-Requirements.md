@@ -1,5 +1,5 @@
 ## 1. Programming Language & Core Framework
-- **Python 3.8+** (for modern features and library compatibility)
+- **Python 3.8+** 
 
 ## 2. Core Libraries
 
