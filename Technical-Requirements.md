@@ -5,9 +5,9 @@
 
 ### File I/O & Configuration Management
 - **PyYAML** - YAML configuration file parsing and validation
-- **json** - JSON file handling (scene.json)
+- **json** - JSON file handling 
 - **os** - File system operations and path management
-- **pathlib** - Modern path handling (recommended over os.path)
+- **pathlib** - Modern path handling
 - **glob** - File pattern matching for config discovery
 
 ### 3D Geometry & Mesh Processing
@@ -28,8 +28,8 @@
 - **scipy.spatial** - Spatial transformations and geometric calculations
 - **math** - Basic mathematical functions
 
-### Potential 3D Libraries (depending on augmentation needs)
-- **Open3D** - Advanced 3D data processing (if complex operations needed)
+### Potential 3D Libraries
+- **Open3D** - Advanced 3D data processing 
 - **PyMeshLab** - Mesh processing algorithms
 - **matplotlib** - 3D visualization for debugging/preview
 
