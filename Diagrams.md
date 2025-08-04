@@ -1,5 +1,5 @@
 # Use Case Diagram
-<img width="819" height="722" alt="use_case" src="https://github.com/user-attachments/assets/78e91089-c159-427c-83b7-fe17568b2603" /></br>
+<img width="861" height="735" alt="Untitled (1) (1)" src="https://github.com/user-attachments/assets/2b1d2575-68eb-446b-9324-c66a4364c535" /></br>
 # Data Flow Diagram
 <img width="539" height="641" alt="Başlıksız Diyagram drawio" src="https://github.com/user-attachments/assets/4183320d-321f-4f37-a9d8-4461a6fe676d" /></br>
 # Component Diagram
