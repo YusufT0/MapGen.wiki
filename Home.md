@@ -1,10 +1,10 @@
 # Project Overview
-MapGen is a map augmentation tool that allows users to import, modify, and export 3D map files with custom objects and preferences through YAML configuration files.
+MapGen is a map augmentation tool for unity that allows users to import, modify, and export 3D map files with custom objects and preferences through YAML configuration files.
 
 ## Functional Requirements
 
 ### Map Import & File Format Support
-- **Input Support**: .dae, .obj, .stl, .glb mesh files as base map geometry
+- **Input Support**: .fbx 
 - **Material Support**: .mtl files for OBJ textures and materials
 
 ### Model Editing & Augmentation Capabilities
