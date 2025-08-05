@@ -1,5 +1,6 @@
 ## 1. Programming Language & Core Framework
 - **Python 3.8+** 
+- **Unity (C#)**
 
 ## 2. Core Libraries
 
@@ -47,10 +48,7 @@
 
 ### Input Formats
 - **.yaml** - Configuration files
-- **.obj** - 3D model input (with .mtl materials)
-- **.stl** - STL mesh files
-- **.dae** - COLLADA files
-- **.glb/.gltf** - glTF format support
+- **.fbx** - Unity model files
 
 ### Output Formats
 - **.obj** - Wavefront OBJ
