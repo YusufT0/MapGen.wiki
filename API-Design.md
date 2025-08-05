@@ -1,25 +1,62 @@
-## Endpoints
+API Endpoints
+This section outlines the available API endpoints provided by the backend service.
 
-1- POST/create_configs
-**Input:**</br>
-+obj_path: String
-+mtl_path: String
-+config_path: String
-**Output:**
-response: Status Code
-side effect: Writes map configs to configs folder
+POST /create_configs
+Description:
+Creates configuration files using the provided .obj, .mtl, and config.yaml file paths. The resulting configs are saved in the configs directory.
 
-2- POST/create_maps
-**Input:**
+Input:
+
+obj_path: string
+
+mtl_path: string
+
+config_path: string
+
 Output:
-response: Status Code
-side effect: Writes map files to the maps folder
 
-3- GET/get_config_path
-**Input:**
+response: HTTP status code
+
+Side Effect:
+
+Writes map configuration files to the configs directory.
+
+POST /create_maps
+Description:
+Generates map files based on the existing configuration files.
+
+Input:
+
+(None)
+
 Output:
-response: Path of the configs folder
 
-4- GET/get_map_path
-**Input:**
-Output: Path of the maps folder
+response: HTTP status code
+
+Side Effect:
+
+Writes map files to the maps directory.
+
+GET /get_config_path
+Description:
+Returns the absolute path to the configs directory.
+
+Input:
+
+(None)
+
+Output:
+
+response: string (path to the configs directory)
+
+GET /get_map_path
+Description:
+Returns the absolute path to the maps directory.
+
+Input:
+
+(None)
+
+Output:
+
+response: string (path to the maps directory)
