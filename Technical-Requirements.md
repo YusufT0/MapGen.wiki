@@ -6,6 +6,7 @@
 
 ### File I/O & Configuration Management
 - **PyYAML** - YAML configuration file parsing and validation
+- **FastAPI** - API Library
 - **json** - JSON file handling 
 - **os** - File system operations and path management
 - **pathlib** - Modern path handling
@@ -21,6 +22,7 @@
 
 ### Data Processing & Validation
 - **jsonschema** - YAML/JSON configuration validation
+- **pydantic** - Data validation library
 
 ## 3. Augmentation & Environment Manipulation
 
