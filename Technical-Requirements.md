@@ -67,3 +67,4 @@
 
 ### Unity C# Testing - Unity Test Framework (UTF)
 - Unity-related code, including scene management, model importing and UI functionality.
+- The NUnit framework is used to write structured unit and integration tests for C# in Edit and Play Mode.
