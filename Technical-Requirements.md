@@ -60,7 +60,7 @@
 ## 6. Testing Strategy and Frameworks
 
 ### Python Backend Testing - pytest
-- Covers API endpoints, configuration file validation, 3D mesh processing functions, and other critical logic.
+- Cover API endpoints, configuration file validation, 3D mesh processing functions, and other critical logic.
 
 ### Static Code Analysis - pylint (Python)
 - Integrated into the CI/CD pipeline, ensuring consistent code standards before merging changes.
