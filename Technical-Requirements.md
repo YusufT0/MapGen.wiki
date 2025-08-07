@@ -57,3 +57,13 @@
 - **.stl** - STL meshes
 - **.glb** - Binary glTF
 
+## 6. Testing Strategy and Frameworks
+
+### Python Backend Testing - pytest
+- Covers API endpoints, configuration file validation, 3D mesh processing functions, and other critical logic.
+
+### Static Code Analysis - pylint (Python)
+- Integrated into the CI/CD pipeline, ensuring consistent code standards before merging changes.
+
+### Unity C# Testing - Unity Test Framework (UTF)
+- Unity-related code, including scene management, model importing and UI functionality.
