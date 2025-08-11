@@ -5,7 +5,6 @@ MapGen is a map augmentation tool for unity that allows users to import, modify,
 
 ### Map Import & File Format Support
 - **Input Support**: .fbx 
-- **Material Support**: .mtl files for OBJ textures and materials
 
 ### Model Editing & Augmentation Capabilities
 Users can modify imported meshes through YAML configuration:
@@ -20,7 +19,7 @@ Users can modify imported meshes through YAML configuration:
 - **Library Management**: Organize and reuse custom models across projects
 
 ### Export & Output Management
-- **Multi-format Export**: .obj, .dae, .stl, .glb output formats
+- **Multi-format Export**: .obj, .stl, .glb output formats
 - **Batch Export**: Process multiple configurations in single operation
 - **Organized Output**: Structured file organization in output directories
 - **Metadata Preservation**: Maintain material and texture information
