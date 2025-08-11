@@ -1,5 +1,5 @@
 # Use Case Diagram
-<img width="861" height="782" alt="Untitled (2) (1)" src="https://github.com/user-attachments/assets/c31b5b07-7c66-40cf-a67e-7cb1055408e4" /></br>
+![use_case_final](https://github.com/user-attachments/assets/3fa7de8d-f027-4fc4-968e-3e8632c7a251)
 # Component Diagram
 ![component_diagram](https://github.com/user-attachments/assets/3baa6406-eb8a-47dc-937a-edc98f7ef483)</br>
 # Sequence Diagram
