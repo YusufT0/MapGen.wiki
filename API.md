@@ -24,7 +24,7 @@ Creates configuration files using the provided `.obj`, `.mtl`, and `config.yaml`
 Generates map files based on the existing configuration files.
 
 **Input:**
-- (None)
+- base_map: string 
 
 **Output:**
 - response: HTTP status code
