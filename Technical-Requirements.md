@@ -1,6 +1,6 @@
 ## 1. Programming Language & Core Framework
 - **Python 3.8+** 
-- **Unity (C#)**
+- **Unity (C#) 6.1**
 
 ## 2. Core Libraries
 
