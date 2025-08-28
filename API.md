@@ -77,7 +77,7 @@ Deletes all files in the configs directory except for info.txt.
 - (None)
 
 **Output:**
--response: JSON status message
+- response: JSON status message
 
 **Side Effect:**
 - Clears all config files in the configs folder except info.txt
@@ -91,7 +91,7 @@ Deletes all files in the maps directory except for info.txt.
 - (None)
 
 **Output:**
--response: JSON status message
+- response: JSON status message
 
 **Side Effect:**
 - Clears all map files in the maps folder except info.txt
