@@ -53,3 +53,45 @@ Returns the absolute path to the `maps` directory.
 
 **Output:**
 - response: string (path to the maps directory)
+
+## GET /start_progress/{task_id}
+
+**Description:**  
+Starts progress tracking. The process is monitored via WebSocket. Called before map generation.
+
+**Input:**
+- task_id: string — Unique task identifier
+
+**Output:**
+- response: JSON message confirming that progress tracking has started
+
+**Side Effect:**
+- Starts an internal async task that simulates progress values (0.0 to 1.0)
+
+## DELETE /clear_configs
+
+**Description:**  
+Deletes all files in the configs directory except for info.txt.
+
+**Input:**
+- (None)
+
+**Output:**
+-response: JSON status message
+
+**Side Effect:**
+- Clears all config files in the configs folder except info.txt
+
+## DELETE /clear_configs
+
+**Description:**  
+Deletes all files in the maps directory except for info.txt.
+
+**Input:**
+- (None)
+
+**Output:**
+-response: JSON status message
+
+**Side Effect:**
+- Clears all map files in the maps folder except info.txt
