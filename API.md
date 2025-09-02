@@ -48,11 +48,54 @@ Generates map files based on the existing configuration files.
 **Side Effect:**
 - Writes map files to the `maps` directory.
 
+## GET /configs/list
+
+**Description:**  
+Returns a list of all config files in the configs directory (excluding info.txt).
+
+**Input:**
+- None
+
+**Output:**
+- "files": ["config1.yaml", "config2.yaml",...]
+
+## GET /configs/file/{filename}
+
+**Description:**  
+Returns the requested config file for download.
+
+**Input:**
+- filename: name of the config file
+
+**Output:**
+- File download (if file exists)
+
+## GET /maps/list
+
+**Description:**  
+Returns a list of all map files in the maps directory (excluding info.txt).
+
+**Input:**
+- None
+
+**Output:**
+- "files": ["map_abc123.json", "map_xyz789.json",...]
+
+## GET /maps/file/{filename}
+
+**Description:**  
+Returns the requested map file for download.
+
+**Input:**
+- filename: name of the map file
+
+**Output:**
+- File download (if file exists)
 
 ## GET /start_progress/{task_id}
 
 **Description:**  
-Starts progress tracking. The process is monitored via WebSocket. Called before map generation.
+Checks the progress tracking status for a given task ID.
 
 **Input:**
 - task_id: string — Unique task identifier
@@ -62,6 +105,20 @@ Starts progress tracking. The process is monitored via WebSocket. Called before 
 
 **Side Effect:**
 - Starts an internal async task that progress values (0.0 to 1.0)
+
+## WebSocket /ws/progress/{task_id}
+
+**Description:**  
+WebSocket connection to monitor progress for map generation.
+
+**Input:**
+- task_id: string (in URL)
+
+**Output:**
+- Sends periodic JSON messages
+
+**Side Effect:**
+- Automatically closes connection after progress reaches 1.0.
 
 ## DELETE /clear_configs
 
