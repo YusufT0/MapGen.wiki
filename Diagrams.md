@@ -3,4 +3,4 @@
 # Component Diagram
 ![component_diagram](https://github.com/user-attachments/assets/3baa6406-eb8a-47dc-937a-edc98f7ef483)</br>
 # Sequence Diagram
-![image0](https://github.com/user-attachments/assets/ff57164c-9a34-46e7-a075-1e955903d15e)
+<img width="1709" height="2609" alt="SequenceSon" src="https://github.com/user-attachments/assets/144b49b9-c999-4536-8da7-add6b8d7676e" />
