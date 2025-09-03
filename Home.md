@@ -4,7 +4,7 @@ MapGen is a map augmentation tool for unity that allows users to import, modify,
 ## Functional Requirements
 
 ### Map Import & File Format Support
-- **Input Support**: .fbx 
+- **Input Support**: .fbx , .obj
 
 ### Model Editing & Augmentation Capabilities
 Users can modify imported meshes through YAML configuration:
